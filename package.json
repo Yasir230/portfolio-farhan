@@ -1,0 +1,10 @@
+{
+    "name": "portfolio-farhan",
+    "version": "1.0.0",
+    "description": "M. Farhan Mulyana — Mechanical Engineer Portfolio",
+    "private": true,
+    "scripts": {
+        "dev": "npx serve .",
+        "start": "npx serve ."
+    }
+}
